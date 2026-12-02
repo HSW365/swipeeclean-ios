@@ -54,4 +54,14 @@ android/.idea/
 
 # Temporary
 .tmp/
-.temp/
+.temp/.env.*
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+*.keystore
+*.jks
+service-account*.json
+secrets/
+*.sqlite
