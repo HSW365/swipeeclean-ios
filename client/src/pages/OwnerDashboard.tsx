@@ -13,7 +13,7 @@ export default function OwnerDashboard() {
   const { toast } = useToast();
   // Owner PIN session (owner-login.js); the server confirms the same token on /api/auth/user.
   const pinOwner = useOwner();
-  const isOwner = pinOwner || serverOwner || (isAuthenticated && (user as any)?.email === "hoodstarent365@gmail.com");
+  const isOwner = pinOwner || serverOwner || (isAuthenticated && (user as any)?.email === "hsw365media@gmail.com");
 
   useEffect(() => {
     if (!isLoading && !isAuthenticated && !pinOwner) {

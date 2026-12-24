@@ -241,7 +241,7 @@ REPLIT_DOMAINS=...
 
 ### Contact Information
 - **Primary Email**: swipeeclean@gmail.com
-- **Payment Support**: hoodstarent365@gmail.com
+- **Payment Support**: hsw365media@gmail.com
 - **Cash App**: $hsw365
 
 ### Support Features

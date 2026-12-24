@@ -111,10 +111,10 @@ export default function SimplePayPalButton() {
           Contact us for manual subscription setup
         </p>
         <a 
-          href="mailto:hoodstarent365@gmail.com?subject=SwipeeClean Subscription Help&body=I need help setting up my $4.99/month SwipeeClean subscription."
+          href="mailto:hsw365media@gmail.com?subject=SwipeeClean Subscription Help&body=I need help setting up my $4.99/month SwipeeClean subscription."
           className="text-blue-600 hover:text-blue-700 underline font-medium"
         >
-          Email: hoodstarent365@gmail.com
+          Email: hsw365media@gmail.com
         </a>
       </div>
 

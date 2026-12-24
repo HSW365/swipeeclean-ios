@@ -8,7 +8,7 @@ const OWNER_PIN_URL = "https://lsxdlmrjrcivxwgfkpop.supabase.co/functions/v1/own
 const CACHE_MS = 5 * 60 * 1000;
 
 // The owner identity the app already uses for its owner-only areas.
-export const OWNER_EMAIL = "hoodstarent365@gmail.com";
+export const OWNER_EMAIL = "hsw365media@gmail.com";
 
 const verified = new Map<string, number>();
 
