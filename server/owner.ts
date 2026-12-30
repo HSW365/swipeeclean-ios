@@ -4,7 +4,7 @@
 // and only a positive answer grants owner/VIP access. Positive results are cached for 5 minutes.
 import type { Request } from "express";
 
-const OWNER_PIN_URL = "https://lsxdlmrjrcivxwgfkpop.supabase.co/functions/v1/owner-pin";
+const OWNER_PIN_URL = "https://hsw365-chat.onrender.com/owner";
 const CACHE_MS = 5 * 60 * 1000;
 
 // The owner identity the app already uses for its owner-only areas.
@@ -22,7 +22,7 @@ export async function verifyOwnerToken(token: unknown): Promise<boolean> {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ a: "verify", token }),
-      signal: AbortSignal.timeout(5000),
+      signal: AbortSignal.timeout(60_000),
     });
     const data: any = await r.json().catch(() => null);
     if (data && data.ok === true) {
